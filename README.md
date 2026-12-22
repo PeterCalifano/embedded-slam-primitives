@@ -1,6 +1,6 @@
 # embedded-slam-primitives
 
-C99 data structures supporting bounded-memory feature tracking. **Initial design and executable kernel, not flight-qualified or MISRA-compliant software.** The intended GitHub repository is `PeterCalifano/embedded-slam-primitives`, **private**. Remote publication was not performed during preparation.
+C99 data structures supporting bounded-memory feature tracking. **Initial design and executable kernel, not flight-qualified or MISRA-compliant software.** The GitHub repository `PeterCalifano/embedded-slam-primitives` is public.
 
 Start with [the design](docs/DESIGN.md), [handoff](docs/HANDOFF.md) and [execution evidence](verification/REPORT.md). The design was the first local Git commit. Source baselines and file hashes are recorded in [the provenance manifest](docs/source-manifest.json).
 
